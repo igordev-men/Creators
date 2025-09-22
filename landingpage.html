@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creators • Ideias com IA – Case para Recrutadores</title>
+  <meta name="description" content="Case do projeto Creators: ferramenta com IA que analisa vídeos de referência e gera ideias, ganchos e insights para criadores. Página voltada a recrutadores." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji','Segoe UI Emoji'; }
+    .gradient { background: radial-gradient(1200px 600px at 80% -10%, rgba(99,102,241,0.25), transparent), radial-gradient(1000px 500px at -10% 0%, rgba(236,72,153,0.25), transparent); }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.06); }
+    .tag { border: 1px solid rgba(255,255,255,0.12); }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100">
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur border-b border-white/10 bg-neutral-950/70">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="font-extrabold tracking-tight text-lg">Creators<span class="text-fuchsia-400">.</span></a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm text-neutral-300">
+        <a href="#sobre" class="hover:text-white">Sobre</a>
+        <a href="#como-funciona" class="hover:text-white">Como funciona</a>
+        <a href="#features" class="hover:text-white">Recursos</a>
+        <a href="#case" class="hover:text-white">Case</a>
+        <a href="#roadmap" class="hover:text-white">Roadmap</a>
+        <a href="#contato" class="hover:text-white">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a target="_blank" rel="noopener" href="https://github.com/SEU_USUARIO/creators" class="hidden sm:inline-flex text-xs px-3 py-1.5 rounded-lg border border-white/10 hover:border-white/20">GitHub</a>
+        <a href="#demo" class="inline-flex text-xs px-3 py-1.5 rounded-lg bg-fuchsia-600 hover:bg-fuchsia-500">Ver demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="gradient border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Gere ideias de conteúdo <span class="text-fuchsia-400">em minutos</span> com IA</h1>
+        <p class="mt-4 text-neutral-300 text-lg">O <strong>Creators</strong> analisa seus vídeos de referência e retorna <em>ganchos</em>, momentos-chave e roteiros sugeridos. Projeto em desenvolvimento — esta página resume objetivo, arquitetura e próximos passos.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <span class="tag rounded-full text-xs px-3 py-1">Projeto pessoal</span>
+          <span class="tag rounded-full text-xs px-3 py-1">IA aplicada</span>
+          <span class="tag rounded-full text-xs px-3 py-1">Em desenvolvimento</span>
+          <span class="tag rounded-full text-xs px-3 py-1">Case para recrutadores</span>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#case" class="px-5 py-3 rounded-xl bg-white text-neutral-900 font-semibold hover:bg-neutral-100">Ler o case</a>
+          <a href="#tech" class="px-5 py-3 rounded-xl border border-white/10 hover:border-white/20">Stack técnica</a>
+        </div>
+        <p class="mt-4 text-xs text-neutral-400">Status: MVP em construção • Última atualização: <span id="lastUpdate">set/2025</span></p>
+      </div>
+      <div class="relative">
+        <div class="aspect-video w-full rounded-2xl overflow-hidden border border-white/10 bg-neutral-900 grid place-items-center">
+          <!-- Substitua por um GIF ou iframe de demo -->
+          <span class="text-neutral-400 text-sm">Coloque aqui um GIF/iframe da demo (ex.: Loom/YouTube)</span>
+        </div>
+        <div class="absolute -bottom-6 -right-6 hidden md:block">
+          <div class="glass rounded-2xl p-4 border border-white/10 shadow-xl">
+            <p class="text-xs text-neutral-300">Meta do MVP: reduzir <strong>30–40%</strong> do tempo de planejamento e elevar <strong>20–25%</strong> o engajamento por ganchos melhores.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE / RESUMO EXECUTIVO -->
+  <section id="sobre" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h2 class="text-2xl font-bold">Resumo executivo</h2>
+        <p class="mt-3 text-neutral-300">Criadores perdem horas escolhendo temas e cortes. O <strong>Creators</strong> recebe vídeos de referência, extrai sinais (fala, cenas, picos de retenção simulados) e propõe <em>ganchos</em>, ideias de roteiros e cortes prioritários. Objetivo: acelerar planejamento, padronizar qualidade e facilitar constância de publicações.</p>
+      </div>
+      <aside class="space-y-3">
+        <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Contribuições</h3>
+          <ul class="mt-2 text-sm text-neutral-300 list-disc pl-4">
+            <li>Produto/UX</li>
+            <li>Protótipo front-end</li>
+            <li>Integração com IA</li>
+            <li>Arquitetura e métricas</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Papel buscado</h3>
+          <p class="mt-2 text-sm text-neutral-300">Estágio/Junior • Front‑end / Product / IA aplicada</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-bold">Como funciona</h2>
+      <div class="mt-8 grid md:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <p class="text-xs uppercase tracking-wide text-neutral-400">Etapa 1</p>
+          <h3 class="font-semibold mt-1">Upload de referências</h3>
+          <p class="text-neutral-300 text-sm mt-2">Links/arquivos de vídeos como base temática e estética.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <p class="text-xs uppercase tracking-wide text-neutral-400">Etapa 2</p>
+          <h3 class="font-semibold mt-1">Análise multimodal</h3>
+          <p class="text-neutral-300 text-sm mt-2">Transcrição, detecção de cenas/objetos, ritmo, tópicos e intenções.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <p class="text-xs uppercase tracking-wide text-neutral-400">Etapa 3</p>
+          <h3 class="font-semibold mt-1">Geração de ideias</h3>
+          <p class="text-neutral-300 text-sm mt-2">Sugere ganchos, roteiros curtos e cortes com prioridades.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <p class="text-xs uppercase tracking-wide text-neutral-400">Etapa 4</p>
+          <h3 class="font-semibold mt-1">Entrega acionável</h3>
+          <p class="text-neutral-300 text-sm mt-2">Checklist para gravar/editar + export CSV/Notion para calendário.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-bold">Recursos do MVP</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Ganchos prontos</h3>
+          <p class="text-neutral-300 text-sm mt-2">5–10 opções por tema com variações de tom (curioso, direto, emocional).</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Mapa de momentos</h3>
+          <p class="text-neutral-300 text-sm mt-2">Linha do tempo com cortes sugeridos e breve justificativa.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Roteiro 60–90s</h3>
+          <p class="text-neutral-300 text-sm mt-2">Estrutura AIDA com CTA final e lista de B‑rolls.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Exportações</h3>
+          <p class="text-neutral-300 text-sm mt-2">CSV/JSON + integração simples com Notion.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Guidelines</h3>
+          <p class="text-neutral-300 text-sm mt-2">Tom de voz e persona salvos por projeto.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Privacidade</h3>
+          <p class="text-neutral-300 text-sm mt-2">Upload opcional; links públicos; remover dados com 1 clique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE / IMPACTO (XYZ) -->
+  <section id="case" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-8 items-start">
+      <div class="md:col-span-2">
+        <h2 class="text-2xl font-bold">Case e impacto esperado</h2>
+        <div class="mt-4 p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <p class="text-neutral-200"><strong>Em desenvolvimento:</strong> Creators, ferramenta que analisa vídeos de referência e sugere novos conteúdos, ganchos e insights, com objetivo de reduzir <strong>30–40%</strong> do tempo de planejamento e elevar <strong>20–25%</strong> o engajamento.</p>
+        </div>
+        <div class="mt-6 grid sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+            <p class="text-sm text-neutral-400">Tempo economizado</p>
+            <p class="text-2xl font-extrabold">30–40%</p>
+          </div>
+          <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+            <p class="text-sm text-neutral-400">+ Conteúdo/semana</p>
+            <p class="text-2xl font-extrabold">3–5 posts</p>
+          </div>
+          <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+            <p class="text-sm text-neutral-400">Engajamento</p>
+            <p class="text-2xl font-extrabold">+20–25%</p>
+          </div>
+        </div>
+      </div>
+      <aside class="space-y-4">
+        <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Links</h3>
+          <ul class="mt-2 text-sm text-fuchsia-300 space-y-1">
+            <li><a target="_blank" rel="noopener" href="https://SEU_DOMINIO.app" class="hover:underline">Live (Landing)</a></li>
+            <li><a target="_blank" rel="noopener" href="https://github.com/SEU_USUARIO/creators" class="hover:underline">Repositório</a></li>
+            <li><a target="_blank" rel="noopener" href="#demo" class="hover:underline">Vídeo demo (Loom/YouTube)</a></li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Meu papel</h3>
+          <p class="text-sm text-neutral-300 mt-2">Produto, UX/UI, protótipo front‑end (React/Tailwind) e integração inicial com IA.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ARQUITETURA / STACK -->
+  <section id="tech" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-bold">Arquitetura e Stack</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Visão</h3>
+          <ul class="mt-2 text-sm text-neutral-300 list-disc pl-5 space-y-2">
+            <li><strong>Front-end:</strong> Next.js/React + Tailwind; upload/links; painel de ideias.</li>
+            <li><strong>Serviços de IA:</strong> transcrição, detecção de cenas e LLM para geração de ganchos/roteiros.</li>
+            <li><strong>API:</strong> Node/Express ou Next API Routes; filas para processamento assíncrono.</li>
+            <li><strong>Banco:</strong> Postgres ou MongoDB; storage S3‑compatível.</li>
+          </ul>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900 border border-white/10">
+          <h3 class="font-semibold">Boas práticas</h3>
+          <ul class="mt-2 text-sm text-neutral-300 list-disc pl-5 space-y-2">
+            <li>Logs estruturados + métricas (tempo de geração, tokens, latência).</li>
+            <li>Feature flags para experimentar variações de prompt.</li>
+            <li>Privacy‑by‑design: retenção mínima e exclusão fácil.</li>
+            <li>Testes básicos: unidade e e2e no fluxo principal.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP / CHANGELOG -->
+  <section id="roadmap" class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-bold">Roadmap</h2>
+      <ol class="mt-6 space-y-3 text-sm text-neutral-300">
+        <li class="p-4 rounded-xl bg-neutral-900 border border-white/10"><strong>v0.1</strong> – Landing + demo estática + coleta de interesse (form).</li>
+        <li class="p-4 rounded-xl bg-neutral-900 border border-white/10"><strong>v0.2</strong> – Upload de links, transcrição automática e resumo.</li>
+        <li class="p-4 rounded-xl bg-neutral-900 border border-white/10"><strong>v0.3</strong> – Geração de ganchos + mapa de momentos.</li>
+        <li class="p-4 rounded-xl bg-neutral-900 border border-white/10"><strong>v0.4</strong> – Exportações CSV/Notion; presets de persona.</li>
+        <li class="p-4 rounded-xl bg-neutral-900 border border-white/10"><strong>v1.0</strong> – MVP público com fila e limites gratuitos.</li>
+      </ol>
+
+      <div id="demo" class="mt-12 p-6 rounded-2xl bg-neutral-900 border border-white/10">
+        <h3 class="font-semibold">Demo</h3>
+        <p class="text-sm text-neutral-300 mt-2">Cole aqui um <em>iframe</em> do Loom/YouTube ou um GIF curto do fluxo: adicionar link → gerar ganchos → exportar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / CTA -->
+  <section id="contato" class="">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-bold">Quer ver o Creators em ação?</h2>
+        <p class="mt-3 text-neutral-300">Sou estudante de Engenharia de Software e estou construindo este MVP. Fico feliz em conversar sobre estágio/júnior e mostrar o que já está pronto.</p>
+        <ul class="mt-4 text-sm text-neutral-300 list-disc pl-5">
+          <li>Disponível para testes guiados / feedback</li>
+          <li>Envio de demo gravada sob demanda</li>
+        </ul>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a target="_blank" rel="noopener" href="mailto:seuemail@exemplo.com" class="px-5 py-3 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-500 font-semibold">Entrar em contato</a>
+          <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/SEU_LINKEDIN" class="px-5 py-3 rounded-xl border border-white/10 hover:border-white/20">LinkedIn</a>
+        </div>
+      </div>
+      <form class="p-6 rounded-2xl bg-neutral-900 border border-white/10">
+        <h3 class="font-semibold">Receber atualizações</h3>
+        <p class="text-sm text-neutral-400 mt-1">Deixe seu e‑mail para ser avisado quando sair a versão pública.</p>
+        <div class="mt-4 grid sm:grid-cols-[1fr_auto] gap-3">
+          <input type="email" required placeholder="seu@email.com" class="w-full px-4 py-3 rounded-xl bg-neutral-950 border border-white/10 focus:outline-none focus:ring-2 focus:ring-fuchsia-600" />
+          <button type="button" class="px-5 py-3 rounded-xl bg-white text-neutral-900 font-semibold hover:bg-neutral-100">Quero receber</button>
+        </div>
+        <p class="mt-3 text-[11px] text-neutral-500">Promessa de caixa de entrada limpa: sem spam. Cancelar a qualquer momento.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-400">
+      <p>© <span id="year"></span> Creators — Projeto pessoal de <strong>Igor Torres</strong>.</p>
+      <div class="flex gap-4">
+        <a class="hover:text-white" href="#">Privacidade</a>
+        <a class="hover:text-white" href="#">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
